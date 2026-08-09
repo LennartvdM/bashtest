@@ -84,13 +84,15 @@ The success of this research highlights the dual benefit of video recording prog
   {
     id: 'collab',
     title: 'International Collaboration',
-    content: `PENDING PUBLICATION
+    content: `International multicenter video review on neonatal procedures: lessons learned from a collaborative study
 
-This section will feature our upcoming publication on international collaboration in video review of neonatal care. The study brings together experiences and insights from multiple neonatal units across different countries, examining how video review practices have been adapted and implemented in diverse clinical and cultural contexts.
+This study extends video review beyond the walls of a single unit. Neonatal teams from Leiden University Medical Center and the Medical University of Vienna reviewed each other's recordings together, using the differences between two well-established centers as the starting point for discussion.
 
-The international perspective reveals both universal challenges and context-specific solutions in implementing video review programs. Common themes include the importance of institutional support, staff engagement, and ethical frameworks, while the specific approaches to these challenges vary based on local regulations, cultural norms, and resource availability.
+Five collaborative sessions were held with interprofessional NICU staff from both centers. Each session examined recordings of a different procedure: intubation, less invasive surfactant administration, umbilical and central catheter insertion, and physiologically based cord clamping after birth.
 
-By sharing experiences across borders, we aim to accelerate the adoption of video review in neonatal care worldwide and promote a global community of practice dedicated to continuous improvement in newborn care.
+Watching another team perform a familiar procedure made variations visible that are easily missed from the inside. Differences in preparation, positioning, timing, and the division of roles prompted teams to articulate why they work the way they do, and to weigh which elements of the other center's approach were worth adopting.
+
+The sessions demonstrate that multicenter video review is a feasible and innovative educational approach for identifying practice variations and driving cross-institutional refinement of care, while building an international community of practice around video review in neonatology.
 
 For any questions, feedback, or ideas, please feel free to contact:
 
